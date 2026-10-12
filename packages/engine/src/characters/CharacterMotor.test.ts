@@ -8,7 +8,7 @@ import {
 	lockedPlacement,
 } from "./footLock";
 
-function setup(standing = false) {
+function setup(standing = false, stopClip = false) {
 	const cycle: FootCycle = {
 		name: "walk",
 		frameWidth: 100,
@@ -47,6 +47,11 @@ function setup(standing = false) {
 	};
 	const motor = new CharacterMotor(target, area, () => {}, {
 		current: () => shown,
+		stopping: stopClip ? () => ({ cycle: { ...cycle, name: "stop", switchFrames: [], contacts: [
+			{planted:"L", L:{x:70,y:190}, R:{x:30,y:190}},
+			{planted:"L", L:{x:55,y:195}, R:{x:45,y:198}},
+			{planted:"L", L:{x:45,y:200}, R:{x:55,y:200}}
+		]}, frame:0, flipX:false }) : undefined,
 		select: (d) => ({ cycle, flipX: d === "left" }),
 		standing: standing
 			? () => ({
@@ -78,6 +83,26 @@ function setup(standing = false) {
 	};
 }
 describe("contact motor", () => {
+	it("plays every stop frame forward and backward while holding the same physical support", () => {
+		const {motor, target, pose, cycle} = setup(true, true);
+		cycle.matchedCut = {standing:"standing",headings:["right"],exitFrames:[0],entryFrames:[0]};
+		motor.place({x:960,y:850});
+		void motor.walk([{x:1400,y:850}], "right");
+		const anchor = {...motor.anchor};
+		const check = () => {
+			const p = contactOnScreen(pose(), "L", target, target.scale);
+			expect(p.x).toBeCloseTo(anchor.x,8);expect(p.y).toBeCloseTo(anchor.y,8);
+		};
+		for (const f of [2,1,0]) {
+			expect(pose().cycle.name).toBe("stop");expect(pose().frame).toBe(f);check();motor.update(1000/24);
+		}
+		expect(pose().cycle.name).toBe("walk");expect(pose().frame).toBe(0);check();
+		motor.stop();motor.update(1000);
+		for (const f of [0,1,2]) {
+			expect(pose().cycle.name).toBe("stop");expect(pose().frame).toBe(f);check();motor.update(1000/24);
+		}
+		expect(motor.walking).toBe(false);expect(pose().cycle.name).toBe("standing");check();
+	});
 	it("cuts to standing on a frame boundary, preserving the support", async () => {
 		const { motor, target, pose } = setup(true);
 		motor.place({ x: 960, y: 850 });
