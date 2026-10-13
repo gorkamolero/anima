@@ -3,7 +3,8 @@
 - on-floor: the planted contact point (sheet keypoint projected through the log) lies on
   the scene's walk mask (<scene>/area.json, 384x216 over 1920x1080), every visible frame, including standing and settling;
 - ground speed per cycle (m/s) from contact.ground;
-- cadence (steps/s) = planted-foot switches per second;
+- cadence (steps/s) = planted-foot switches per second, reported only with >= 3 switches
+  (shorter clips: n/a; their rate is the cycle's configured fps);
 - walk length (s) and straight-line distance.
 Usage: walkstats.py <dir-with-scene-subdirs>
 """
@@ -89,11 +90,11 @@ for scene in sorted(glob.glob(os.path.join(root, "*", "area.json"))):
             if n >= 12:
                 speeds[k].append(d / (n / 24))
         dist = math.hypot(w[-1]["x"] - w[0]["x"], w[-1]["y"] - w[0]["y"]) if w else 0
-        rows.append((os.path.relpath(f, root), len(w) / 24, dist, off, len(visible), switches / (len(w) / 24) if w else 0, contacts if footprints else None))
+        rows.append((os.path.relpath(f, root), len(w) / 24, dist, off, len(visible), (switches / (len(w) / 24)) if (w and switches >= 3) else None, contacts if footprints else None))
 
 print("clip".ljust(44), "walk s", " dist px", "off-floor", "steps/s", "object-contacts")
 for r in rows:
-    print(r[0].ljust(44), f"{r[1]:6.1f}", f"{r[2]:7.0f}", f"{r[3]:4d}/{r[4]:<4d}", f"{r[5]:5.2f}", str(r[6]) if r[6] is not None else "MISSING")
+    print(r[0].ljust(44), f"{r[1]:6.1f}", f"{r[2]:7.0f}", f"{r[3]:4d}/{r[4]:<4d}", (f"{r[5]:5.2f}" if r[5] is not None else "  n/a"), str(r[6]) if r[6] is not None else "MISSING")
 print()
 for k, v in sorted(speeds.items()):
     v = sorted(v)
