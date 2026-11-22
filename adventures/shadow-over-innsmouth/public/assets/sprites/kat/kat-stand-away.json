@@ -1,0 +1,33 @@
+{
+	"name": "kat-stand-away",
+	"image": "kat-stand-away.png",
+	"frameWidth": 342,
+	"frameHeight": 1031,
+	"frameCount": 1,
+	"cols": 1,
+	"rows": 1,
+	"fps": 1,
+	"contacts": [
+		{
+			"planted": "L",
+			"L": {
+				"x": 144.82,
+				"y": 969
+			},
+			"R": {
+				"x": 196.18,
+				"y": 969
+			}
+		}
+	],
+	"switchFrames": [0],
+	"source": {
+		"sheet": "kat-walk-away",
+		"frame": 0,
+		"method": "feet-together frame of the stride; feet row and body centre measured from pixels"
+	},
+	"bodyCentreX": 170.5,
+	"bodyCentreY": 484.5,
+	"drawnHeight": 969,
+	"pixelScale": 1
+}

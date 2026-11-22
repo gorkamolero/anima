@@ -1,0 +1,9 @@
+{
+  "model": "fal-ai/nano-banana-2/edit",
+  "requestId": "01a170f3-f080-7311-a72f-49562ed949a7",
+  "styleReferences": [
+    "/Users/gorkolas/Developer/anima/docs/art/@hermes.jpeg",
+    "/Users/gorkolas/Developer/anima/docs/art/@kat.jpeg"
+  ],
+  "prompt": "Create exactly ONE full-body character still of a NEW character in the same art style as the reference images: clean hand-inked painterly cartoon rendering, fine fabric texture, muted colours. The character: Zadok Allen, a very old drunk of Innsmouth: ninety, gaunt, a white beard stained yellow, wild white hair, watery red-rimmed eyes, a filthy long black coat over a torn sweater, baggy trousers held by rope, broken boots, a bottle in one coat pocket. Standing relaxed upright, three-quarter view facing slightly left, arms down, feet slightly apart, neutral expression. Full body and all shoes visible. Centered figure occupies 82 percent of portrait image height, generous empty margin. Plain uniform #828282 gray background, no floor, no shadows, no text, no extra figures."
+}

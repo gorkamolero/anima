@@ -1,0 +1,9 @@
+{
+  "model": "fal-ai/nano-banana-2/edit",
+  "requestId": "01a170f4-2556-7b33-b138-c70e062f73d3",
+  "styleReferences": [
+    "/Users/gorkolas/Developer/anima/docs/art/@hermes.jpeg",
+    "/Users/gorkolas/Developer/anima/docs/art/@kat.jpeg"
+  ],
+  "prompt": "Create exactly ONE full-body character still of a NEW character in the same art style as the reference images: clean hand-inked painterly cartoon rendering, fine fabric texture, muted colours. The character: The Gilman House hotel clerk: a sallow, heavy man of fifty with the first signs of the Innsmouth look, flat wide mouth, thinning slicked hair, a stained white shirt with sleeve garters, a dark waistcoat, dark trousers, a watch chain. Standing relaxed upright, three-quarter view facing slightly left, arms down, feet slightly apart, neutral expression. Full body and all shoes visible. Centered figure occupies 82 percent of portrait image height, generous empty margin. Plain uniform #828282 gray background, no floor, no shadows, no text, no extra figures."
+}

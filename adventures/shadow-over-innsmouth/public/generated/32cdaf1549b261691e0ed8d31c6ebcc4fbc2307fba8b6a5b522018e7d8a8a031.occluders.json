@@ -1,6 +1,6 @@
 [
 	{
-		"id": "left-house-door-8040df-upright-upright",
+		"id": "left-house-door-8040df-upright",
 		"label": "left house door",
 		"bbox": {
 			"x": 310,
@@ -34,19 +34,20 @@
 				"y": 876
 			}
 		],
-		"png": "32cdaf1549b261691e0ed8d31c6ebcc4fbc2307fba8b6a5b522018e7d8a8a031.occluder-left-house-door-8040df-upright-upright-22.png",
+		"png": "32cdaf1549b261691e0ed8d31c6ebcc4fbc2307fba8b6a5b522018e7d8a8a031.occluder-left-house-door-8040df-upright-23.png",
 		"maskCoverage": {
-			"referencePixels": 66045,
-			"retainedPixels": 66045,
+			"referencePixels": 66051,
+			"retainedPixels": 66051,
 			"fraction": 1
 		},
-		"heightMetres": 3.661440941167007,
+		"heightMetres": 5.337084685401625,
 		"floorDecal": false,
+		"floorDecalSource": "height",
 		"obstacle": true,
-		"layerDerivation": 22
+		"layerDerivation": 23
 	},
 	{
-		"id": "right-house-door-aea2be-upright-upright",
+		"id": "right-house-door-aea2be-upright",
 		"label": "right house door",
 		"bbox": {
 			"x": 1253,
@@ -80,19 +81,20 @@
 				"y": 855
 			}
 		],
-		"png": "32cdaf1549b261691e0ed8d31c6ebcc4fbc2307fba8b6a5b522018e7d8a8a031.occluder-right-house-door-aea2be-upright-upright-22.png",
+		"png": "32cdaf1549b261691e0ed8d31c6ebcc4fbc2307fba8b6a5b522018e7d8a8a031.occluder-right-house-door-aea2be-upright-23.png",
 		"maskCoverage": {
-			"referencePixels": 49963,
-			"retainedPixels": 49963,
+			"referencePixels": 49967,
+			"retainedPixels": 49967,
 			"fraction": 1
 		},
-		"heightMetres": 3.2705294483193565,
+		"heightMetres": 5.075541408871245,
 		"floorDecal": false,
+		"floorDecalSource": "height",
 		"obstacle": true,
-		"layerDerivation": 22
+		"layerDerivation": 23
 	},
 	{
-		"id": "far-left-house-88a961-upright-upright",
+		"id": "far-left-house-88a961-upright",
 		"label": "far left house",
 		"bbox": {
 			"x": 0,
@@ -126,19 +128,20 @@
 				"y": 918
 			}
 		],
-		"png": "32cdaf1549b261691e0ed8d31c6ebcc4fbc2307fba8b6a5b522018e7d8a8a031.occluder-far-left-house-88a961-upright-upright-22.png",
+		"png": "32cdaf1549b261691e0ed8d31c6ebcc4fbc2307fba8b6a5b522018e7d8a8a031.occluder-far-left-house-88a961-upright-23.png",
 		"maskCoverage": {
 			"referencePixels": 510067,
 			"retainedPixels": 510067,
 			"fraction": 1
 		},
-		"heightMetres": 4.7180451161093675,
+		"heightMetres": 6.62439302196645,
 		"floorDecal": false,
+		"floorDecalSource": "height",
 		"obstacle": true,
-		"layerDerivation": 22
+		"layerDerivation": 23
 	},
 	{
-		"id": "far-left-house-88a961-flat-flat",
+		"id": "far-left-house-88a961-flat",
 		"label": "far left house",
 		"bbox": {
 			"x": 243,
@@ -172,19 +175,20 @@
 				"y": 948
 			}
 		],
-		"png": "32cdaf1549b261691e0ed8d31c6ebcc4fbc2307fba8b6a5b522018e7d8a8a031.occluder-far-left-house-88a961-flat-flat-22.png",
+		"png": "32cdaf1549b261691e0ed8d31c6ebcc4fbc2307fba8b6a5b522018e7d8a8a031.occluder-far-left-house-88a961-flat-23.png",
 		"maskCoverage": {
 			"referencePixels": 90,
 			"retainedPixels": 90,
 			"fraction": 1
 		},
-		"heightMetres": 0.23370691149600098,
+		"heightMetres": 0.3164500619178787,
 		"floorDecal": true,
+		"floorDecalSource": "explicit",
 		"obstacle": true,
-		"layerDerivation": 22
+		"layerDerivation": 23
 	},
 	{
-		"id": "far-right-house-85fad2-upright-upright",
+		"id": "far-right-house-85fad2-upright",
 		"label": "far right house",
 		"bbox": {
 			"x": 1111,
@@ -218,19 +222,20 @@
 				"y": 955
 			}
 		],
-		"png": "32cdaf1549b261691e0ed8d31c6ebcc4fbc2307fba8b6a5b522018e7d8a8a031.occluder-far-right-house-85fad2-upright-upright-22.png",
+		"png": "32cdaf1549b261691e0ed8d31c6ebcc4fbc2307fba8b6a5b522018e7d8a8a031.occluder-far-right-house-85fad2-upright-23.png",
 		"maskCoverage": {
 			"referencePixels": 597633,
 			"retainedPixels": 597633,
 			"fraction": 1
 		},
-		"heightMetres": 4.869352891022329,
+		"heightMetres": 6.5377472441139295,
 		"floorDecal": false,
+		"floorDecalSource": "height",
 		"obstacle": true,
-		"layerDerivation": 22
+		"layerDerivation": 23
 	},
 	{
-		"id": "far-right-house-85fad2-flat-flat",
+		"id": "far-right-house-85fad2-flat",
 		"label": "far right house",
 		"bbox": {
 			"x": 1518,
@@ -244,15 +249,16 @@
 				"y": 977
 			}
 		],
-		"png": "32cdaf1549b261691e0ed8d31c6ebcc4fbc2307fba8b6a5b522018e7d8a8a031.occluder-far-right-house-85fad2-flat-flat-22.png",
+		"png": "32cdaf1549b261691e0ed8d31c6ebcc4fbc2307fba8b6a5b522018e7d8a8a031.occluder-far-right-house-85fad2-flat-23.png",
 		"maskCoverage": {
 			"referencePixels": 170,
 			"retainedPixels": 170,
 			"fraction": 1
 		},
-		"heightMetres": 0.17089683847849205,
+		"heightMetres": 0.22746831566660192,
 		"floorDecal": true,
+		"floorDecalSource": "explicit",
 		"obstacle": true,
-		"layerDerivation": 22
+		"layerDerivation": 23
 	}
 ]

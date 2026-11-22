@@ -1,6 +1,51 @@
 [
 	{
-		"id": "desk-0-55e961-upright-upright",
+		"id": "books-0-55e961-upright",
+		"label": "books-0",
+		"bbox": {
+			"x": 232,
+			"y": 548,
+			"w": 244,
+			"h": 40
+		},
+		"baseline": [
+			{
+				"x": 281.5,
+				"y": 585
+			},
+			{
+				"x": 292.5,
+				"y": 586
+			},
+			{
+				"x": 303.5,
+				"y": 588
+			},
+			{
+				"x": 314.5,
+				"y": 588
+			},
+			{
+				"x": 325.5,
+				"y": 586
+			},
+			{
+				"x": 336.5,
+				"y": 585
+			}
+		],
+		"png": "c90a58cccf2e625ab3772618b423b32e3514301ae271b87043f1fba952b2787a.occluder-books-0-55e961-upright-23.png",
+		"maskCoverage": {
+			"referencePixels": 6375,
+			"retainedPixels": 6375,
+			"fraction": 1
+		},
+		"floorDecalSource": "height",
+		"obstacle": true,
+		"layerDerivation": 23
+	},
+	{
+		"id": "desk-0-55e961-upright",
 		"label": "desk-0",
 		"bbox": {
 			"x": 187,
@@ -34,19 +79,65 @@
 				"y": 830
 			}
 		],
-		"png": "c90a58cccf2e625ab3772618b423b32e3514301ae271b87043f1fba952b2787a.occluder-desk-0-55e961-upright-upright-22.png",
+		"png": "c90a58cccf2e625ab3772618b423b32e3514301ae271b87043f1fba952b2787a.occluder-desk-0-55e961-upright-23.png",
 		"maskCoverage": {
 			"referencePixels": 145528,
 			"retainedPixels": 145528,
 			"fraction": 1
 		},
-		"heightMetres": 1.6962245552519886,
+		"heightMetres": 0.8689283529279164,
 		"floorDecal": false,
+		"floorDecalSource": "height",
 		"obstacle": true,
-		"layerDerivation": 22
+		"layerDerivation": 23
 	},
 	{
-		"id": "railing-0-55e961-upright-upright",
+		"id": "doors-0-55e961-upright",
+		"label": "doors-0",
+		"bbox": {
+			"x": 480,
+			"y": 283,
+			"w": 201,
+			"h": 281
+		},
+		"baseline": [
+			{
+				"x": 633.5,
+				"y": 564
+			},
+			{
+				"x": 641.5,
+				"y": 564
+			},
+			{
+				"x": 649.5,
+				"y": 564
+			},
+			{
+				"x": 657.5,
+				"y": 564
+			},
+			{
+				"x": 665.5,
+				"y": 564
+			},
+			{
+				"x": 670.5,
+				"y": 564
+			}
+		],
+		"png": "c90a58cccf2e625ab3772618b423b32e3514301ae271b87043f1fba952b2787a.occluder-doors-0-55e961-upright-23.png",
+		"maskCoverage": {
+			"referencePixels": 50701,
+			"retainedPixels": 50701,
+			"fraction": 1
+		},
+		"floorDecalSource": "height",
+		"obstacle": true,
+		"layerDerivation": 23
+	},
+	{
+		"id": "railing-0-55e961-upright",
 		"label": "railing-0",
 		"bbox": {
 			"x": 800,
@@ -80,19 +171,20 @@
 				"y": 757
 			}
 		],
-		"png": "c90a58cccf2e625ab3772618b423b32e3514301ae271b87043f1fba952b2787a.occluder-railing-0-55e961-upright-upright-22.png",
+		"png": "c90a58cccf2e625ab3772618b423b32e3514301ae271b87043f1fba952b2787a.occluder-railing-0-55e961-upright-23.png",
 		"maskCoverage": {
 			"referencePixels": 34495,
 			"retainedPixels": 34495,
 			"fraction": 1
 		},
-		"heightMetres": 3.9520063086854456,
+		"heightMetres": 4.142567177949487,
 		"floorDecal": false,
+		"floorDecalSource": "height",
 		"obstacle": true,
-		"layerDerivation": 22
+		"layerDerivation": 23
 	},
 	{
-		"id": "railing-1-55e961-upright-upright",
+		"id": "railing-1-55e961-upright",
 		"label": "railing-1",
 		"bbox": {
 			"x": 1567,
@@ -122,19 +214,20 @@
 				"y": 703
 			}
 		],
-		"png": "c90a58cccf2e625ab3772618b423b32e3514301ae271b87043f1fba952b2787a.occluder-railing-1-55e961-upright-upright-22.png",
+		"png": "c90a58cccf2e625ab3772618b423b32e3514301ae271b87043f1fba952b2787a.occluder-railing-1-55e961-upright-23.png",
 		"maskCoverage": {
 			"referencePixels": 4795,
 			"retainedPixels": 4795,
 			"fraction": 1
 		},
-		"heightMetres": 1.0892643540669857,
+		"heightMetres": 0.8768064366393316,
 		"floorDecal": false,
+		"floorDecalSource": "height",
 		"obstacle": true,
-		"layerDerivation": 22
+		"layerDerivation": 23
 	},
 	{
-		"id": "railing-2-55e961-upright-upright",
+		"id": "railing-2-55e961-upright",
 		"label": "railing-2",
 		"bbox": {
 			"x": 1494,
@@ -168,19 +261,20 @@
 				"y": 717
 			}
 		],
-		"png": "c90a58cccf2e625ab3772618b423b32e3514301ae271b87043f1fba952b2787a.occluder-railing-2-55e961-upright-upright-22.png",
+		"png": "c90a58cccf2e625ab3772618b423b32e3514301ae271b87043f1fba952b2787a.occluder-railing-2-55e961-upright-23.png",
 		"maskCoverage": {
-			"referencePixels": 7072,
-			"retainedPixels": 7072,
+			"referencePixels": 7065,
+			"retainedPixels": 7065,
 			"fraction": 1
 		},
-		"heightMetres": 1.19880850456621,
+		"heightMetres": 0.8991607044578975,
 		"floorDecal": false,
+		"floorDecalSource": "height",
 		"obstacle": true,
-		"layerDerivation": 22
+		"layerDerivation": 23
 	},
 	{
-		"id": "railing-3-55e961-upright-upright",
+		"id": "railing-3-55e961-upright",
 		"label": "railing-3",
 		"bbox": {
 			"x": 1493,
@@ -214,19 +308,20 @@
 				"y": 716
 			}
 		],
-		"png": "c90a58cccf2e625ab3772618b423b32e3514301ae271b87043f1fba952b2787a.occluder-railing-3-55e961-upright-upright-22.png",
+		"png": "c90a58cccf2e625ab3772618b423b32e3514301ae271b87043f1fba952b2787a.occluder-railing-3-55e961-upright-23.png",
 		"maskCoverage": {
 			"referencePixels": 12879,
 			"retainedPixels": 12879,
 			"fraction": 1
 		},
-		"heightMetres": 1.1943205988219896,
+		"heightMetres": 0.8999930656681228,
 		"floorDecal": false,
+		"floorDecalSource": "height",
 		"obstacle": true,
-		"layerDerivation": 22
+		"layerDerivation": 23
 	},
 	{
-		"id": "railing-4-55e961-upright-upright",
+		"id": "railing-4-55e961-upright",
 		"label": "railing-4",
 		"bbox": {
 			"x": 818,
@@ -260,13 +355,198 @@
 				"y": 398
 			}
 		],
-		"png": "c90a58cccf2e625ab3772618b423b32e3514301ae271b87043f1fba952b2787a.occluder-railing-4-55e961-upright-upright-22.png",
+		"png": "c90a58cccf2e625ab3772618b423b32e3514301ae271b87043f1fba952b2787a.occluder-railing-4-55e961-upright-23.png",
 		"maskCoverage": {
 			"referencePixels": 5378,
 			"retainedPixels": 5378,
 			"fraction": 1
 		},
+		"floorDecalSource": "height",
 		"obstacle": true,
-		"layerDerivation": 22
+		"layerDerivation": 23
+	},
+	{
+		"id": "rugs-0-55e961-upright",
+		"label": "rugs-0",
+		"bbox": {
+			"x": 276,
+			"y": 776,
+			"w": 1382,
+			"h": 304
+		},
+		"baseline": [
+			{
+				"x": 678.5,
+				"y": 1079
+			},
+			{
+				"x": 839.5,
+				"y": 1077
+			},
+			{
+				"x": 997.5,
+				"y": 1080
+			},
+			{
+				"x": 1091.5,
+				"y": 1077
+			},
+			{
+				"x": 1193.5,
+				"y": 1077
+			},
+			{
+				"x": 1285.5,
+				"y": 1077
+			}
+		],
+		"png": "c90a58cccf2e625ab3772618b423b32e3514301ae271b87043f1fba952b2787a.occluder-rugs-0-55e961-upright-23.png",
+		"maskCoverage": {
+			"referencePixels": 276304,
+			"retainedPixels": 276304,
+			"fraction": 1
+		},
+		"floorDecal": true,
+		"floorDecalSource": "height",
+		"obstacle": true,
+		"heightMetres": 0,
+		"layerDerivation": 23
+	},
+	{
+		"id": "stairs-0-55e961-upright",
+		"label": "stairs-0",
+		"bbox": {
+			"x": 801,
+			"y": 274,
+			"w": 385,
+			"h": 483
+		},
+		"baseline": [
+			{
+				"x": 1001.5,
+				"y": 751
+			},
+			{
+				"x": 1014.5,
+				"y": 752
+			},
+			{
+				"x": 1027.5,
+				"y": 754
+			},
+			{
+				"x": 1040.5,
+				"y": 757
+			},
+			{
+				"x": 1053.5,
+				"y": 757
+			},
+			{
+				"x": 1066.5,
+				"y": 752
+			}
+		],
+		"png": "c90a58cccf2e625ab3772618b423b32e3514301ae271b87043f1fba952b2787a.occluder-stairs-0-55e961-upright-23.png",
+		"maskCoverage": {
+			"referencePixels": 78576,
+			"retainedPixels": 78576,
+			"fraction": 1
+		},
+		"heightMetres": 2.3635368101485414,
+		"floorDecal": false,
+		"floorDecalSource": "height",
+		"obstacle": true,
+		"layerDerivation": 23
+	},
+	{
+		"id": "stairs-0-55e961-flat",
+		"label": "stairs-0",
+		"bbox": {
+			"x": 815,
+			"y": 707,
+			"w": 21,
+			"h": 19
+		},
+		"baseline": [
+			{
+				"x": 817.5,
+				"y": 723
+			},
+			{
+				"x": 818.5,
+				"y": 723
+			},
+			{
+				"x": 828.5,
+				"y": 726
+			},
+			{
+				"x": 829.5,
+				"y": 726
+			},
+			{
+				"x": 830.5,
+				"y": 726
+			}
+		],
+		"png": "c90a58cccf2e625ab3772618b423b32e3514301ae271b87043f1fba952b2787a.occluder-stairs-0-55e961-flat-23.png",
+		"maskCoverage": {
+			"referencePixels": 129,
+			"retainedPixels": 129,
+			"fraction": 1
+		},
+		"heightMetres": 0.10695587522224029,
+		"floorDecal": true,
+		"floorDecalSource": "explicit",
+		"obstacle": true,
+		"layerDerivation": 23
+	},
+	{
+		"id": "stairs-1-55e961-upright",
+		"label": "stairs-1",
+		"bbox": {
+			"x": 808,
+			"y": 411,
+			"w": 378,
+			"h": 343
+		},
+		"baseline": [
+			{
+				"x": 975.5,
+				"y": 745
+			},
+			{
+				"x": 990.5,
+				"y": 747
+			},
+			{
+				"x": 1005.5,
+				"y": 751
+			},
+			{
+				"x": 1020.5,
+				"y": 752
+			},
+			{
+				"x": 1071.5,
+				"y": 750
+			},
+			{
+				"x": 1086.5,
+				"y": 745
+			}
+		],
+		"png": "c90a58cccf2e625ab3772618b423b32e3514301ae271b87043f1fba952b2787a.occluder-stairs-1-55e961-upright-23.png",
+		"maskCoverage": {
+			"referencePixels": 47424,
+			"retainedPixels": 47424,
+			"fraction": 1
+		},
+		"heightMetres": 1.6974572915902921,
+		"floorDecal": false,
+		"floorDecalSource": "height",
+		"obstacle": true,
+		"layerDerivation": 23
 	}
 ]

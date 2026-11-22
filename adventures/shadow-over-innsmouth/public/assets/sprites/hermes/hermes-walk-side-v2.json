@@ -11,16 +11,30 @@
 		"frames": "output/fal/hermes-veo-walk-v2/frames",
 		"start": 89,
 		"end": 120,
-		"plants": [43, 58, 73, 89, 105, 121, 136, 151, 167, 182],
-		"steps": [16, 16],
+		"plants": [
+			43,
+			58,
+			73,
+			89,
+			105,
+			121,
+			136,
+			151,
+			167,
+			182
+		],
+		"steps": [
+			16,
+			16
+		],
 		"seam": 0.04790005190317631,
 		"method": "cut-stride.py: one stride between plants, chosen by step symmetry then seam similarity"
 	},
 	"contacts": [
 		{
 			"L": {
-				"x": 127.0,
-				"y": 995.0
+				"x": 127,
+				"y": 995
 			},
 			"planted": "L",
 			"R": {
@@ -195,8 +209,8 @@
 		},
 		{
 			"R": {
-				"x": 149.0,
-				"y": 997.0
+				"x": 149,
+				"y": 997
 			},
 			"planted": "R",
 			"L": {
@@ -370,7 +384,10 @@
 			"planted": "R"
 		}
 	],
-	"switchFrames": [0, 16],
+	"switchFrames": [
+		0,
+		16
+	],
 	"contactMethod": "physical-foot stance seeds; chained 48px boot SSD with local masked refinement; swing tracked backwards from landing",
 	"contactSeeds": {
 		"switches": [
@@ -378,21 +395,30 @@
 				"frame": 0,
 				"foot": "L",
 				"point": {
-					"x": 127.0,
-					"y": 995.0
+					"x": 127,
+					"y": 995
 				}
 			},
 			{
 				"frame": 16,
 				"foot": "R",
 				"point": {
-					"x": 149.0,
-					"y": 997.0
+					"x": 149,
+					"y": 997
 				}
 			}
 		],
-		"patch": [39.0, 46.845],
+		"patch": [
+			39,
+			46.845
+		],
 		"searchRadius": 24,
 		"method": "cut-stride.py plants"
+	},
+	"facing": "left",
+	"facingCheck": {
+		"method": "codex vision, first frame",
+		"frame": "hermes-walk-side-v2.frame0.png",
+		"date": "2026-10-25T21:51:48.558Z"
 	}
 }

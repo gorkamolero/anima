@@ -1,6 +1,132 @@
 [
 	{
-		"id": "bench-6b9a9a-upright",
+		"id": "benches-0-55e961",
+		"label": "benches-0",
+		"bbox": {
+			"x": 904,
+			"y": 615,
+			"w": 506,
+			"h": 240
+		},
+		"baseline": [
+			{
+				"x": 918.5,
+				"y": 822
+			},
+			{
+				"x": 1315.5,
+				"y": 854
+			},
+			{
+				"x": 1333.5,
+				"y": 851
+			},
+			{
+				"x": 1351.5,
+				"y": 834
+			},
+			{
+				"x": 1385.5,
+				"y": 830
+			},
+			{
+				"x": 1401.5,
+				"y": 828
+			}
+		],
+		"png": "arkham-bus-depot-flat-2d.occluder-benches-0-55e961.png",
+		"maskCoverage": {
+			"referencePixels": 82638,
+			"retainedPixels": 82638,
+			"fraction": 1
+		}
+	},
+	{
+		"id": "buses-0-55e961",
+		"label": "buses-0",
+		"bbox": {
+			"x": 1485,
+			"y": 472,
+			"w": 242,
+			"h": 287
+		},
+		"baseline": [
+			{
+				"x": 1559.5,
+				"y": 755
+			},
+			{
+				"x": 1567.5,
+				"y": 759
+			},
+			{
+				"x": 1575.5,
+				"y": 759
+			},
+			{
+				"x": 1583.5,
+				"y": 759
+			},
+			{
+				"x": 1591.5,
+				"y": 758
+			},
+			{
+				"x": 1598.5,
+				"y": 754
+			}
+		],
+		"png": "arkham-bus-depot-flat-2d.occluder-buses-0-55e961.png",
+		"maskCoverage": {
+			"referencePixels": 54783,
+			"retainedPixels": 54783,
+			"fraction": 1
+		}
+	},
+	{
+		"id": "vending-machines-0-55e961",
+		"label": "vending-machines-0",
+		"bbox": {
+			"x": 84,
+			"y": 349,
+			"w": 364,
+			"h": 588
+		},
+		"baseline": [
+			{
+				"x": 167.5,
+				"y": 933
+			},
+			{
+				"x": 180.5,
+				"y": 937
+			},
+			{
+				"x": 193.5,
+				"y": 937
+			},
+			{
+				"x": 206.5,
+				"y": 937
+			},
+			{
+				"x": 219.5,
+				"y": 934
+			},
+			{
+				"x": 230.5,
+				"y": 932
+			}
+		],
+		"png": "arkham-bus-depot-flat-2d.occluder-vending-machines-0-55e961.png",
+		"maskCoverage": {
+			"referencePixels": 200491,
+			"retainedPixels": 200491,
+			"fraction": 1
+		}
+	},
+	{
+		"id": "bench-6b9a9a",
 		"label": "bench",
 		"bbox": {
 			"x": 903,
@@ -34,129 +160,49 @@
 				"y": 828
 			}
 		],
-		"png": "arkham-bus-depot-flat-2d.occluder-bench-6b9a9a-upright-21.png",
+		"png": "arkham-bus-depot-flat-2d.occluder-bench-6b9a9a.png",
 		"maskCoverage": {
-			"referencePixels": 83555,
-			"retainedPixels": 83555,
+			"referencePixels": 83719,
+			"retainedPixels": 83719,
 			"fraction": 1
-		},
-		"heightMetres": 1.0234036277435665,
-		"floorDecal": false,
-		"obstacle": true,
-		"layerDerivation": 21
+		}
 	},
 	{
-		"id": "bench-6b9a9a-flat",
-		"label": "bench",
-		"bbox": {
-			"x": 1087,
-			"y": 795,
-			"w": 185,
-			"h": 17
-		},
-		"baseline": [
-			{
-				"x": 1271.5,
-				"y": 812
-			}
-		],
-		"png": "arkham-bus-depot-flat-2d.occluder-bench-6b9a9a-flat-21.png",
-		"maskCoverage": {
-			"referencePixels": 164,
-			"retainedPixels": 164,
-			"fraction": 1
-		},
-		"heightMetres": 0.08094763669816789,
-		"floorDecal": true,
-		"obstacle": true,
-		"layerDerivation": 21
-	},
-	{
-		"id": "bus-a161f2-upright",
+		"id": "bus-a161f2",
 		"label": "bus",
 		"bbox": {
 			"x": 1483,
 			"y": 472,
 			"w": 243,
-			"h": 287
+			"h": 304
 		},
 		"baseline": [
 			{
-				"x": 1535.5,
-				"y": 758
+				"x": 1540.5,
+				"y": 770
 			},
 			{
-				"x": 1562.5,
-				"y": 759
-			},
-			{
-				"x": 1571.5,
-				"y": 759
-			},
-			{
-				"x": 1580.5,
-				"y": 759
-			},
-			{
-				"x": 1589.5,
-				"y": 759
-			},
-			{
-				"x": 1596.5,
-				"y": 757
-			}
-		],
-		"png": "arkham-bus-depot-flat-2d.occluder-bus-a161f2-upright-21.png",
-		"maskCoverage": {
-			"referencePixels": 60413,
-			"retainedPixels": 60413,
-			"fraction": 1
-		},
-		"heightMetres": 1.5308569081937355,
-		"floorDecal": false,
-		"obstacle": true,
-		"layerDerivation": 21
-	},
-	{
-		"id": "bus-a161f2-flat",
-		"label": "bus",
-		"bbox": {
-			"x": 1538,
-			"y": 759,
-			"w": 19,
-			"h": 17
-		},
-		"baseline": [
-			{
-				"x": 1545.5,
+				"x": 1544.5,
 				"y": 775
 			},
 			{
-				"x": 1547.5,
-				"y": 775
-			},
-			{
-				"x": 1549.5,
+				"x": 1548.5,
 				"y": 776
 			},
 			{
-				"x": 1551.5,
+				"x": 1552.5,
 				"y": 775
 			},
 			{
-				"x": 1553.5,
-				"y": 775
+				"x": 1555.5,
+				"y": 774
 			}
 		],
-		"png": "arkham-bus-depot-flat-2d.occluder-bus-a161f2-flat-21.png",
+		"png": "arkham-bus-depot-flat-2d.occluder-bus-a161f2.png",
 		"maskCoverage": {
-			"referencePixels": 243,
-			"retainedPixels": 243,
+			"referencePixels": 60656,
+			"retainedPixels": 60656,
 			"fraction": 1
-		},
-		"heightMetres": 0.08233256477105969,
-		"floorDecal": true,
-		"obstacle": true,
-		"layerDerivation": 21
+		}
 	}
 ]

@@ -1,6 +1,6 @@
 [
 	{
-		"id": "hotel-building-cc6e19-upright-upright",
+		"id": "hotel-building-cc6e19-upright",
 		"label": "hotel building",
 		"bbox": {
 			"x": 1249,
@@ -34,7 +34,7 @@
 				"y": 702
 			}
 		],
-		"png": "6065315bab13a573e90332cdee9e30dc20d22c31238b985b255cb48a71651023.occluder-hotel-building-cc6e19-upright-upright-22.png",
+		"png": "6065315bab13a573e90332cdee9e30dc20d22c31238b985b255cb48a71651023.occluder-hotel-building-cc6e19-upright-23.png",
 		"maskCoverage": {
 			"referencePixels": 244483,
 			"retainedPixels": 244483,
@@ -42,11 +42,12 @@
 		},
 		"heightMetres": 3.6199970651289886,
 		"floorDecal": false,
+		"floorDecalSource": "height",
 		"obstacle": true,
-		"layerDerivation": 22
+		"layerDerivation": 23
 	},
 	{
-		"id": "covered-bench-def9a7-upright-upright",
+		"id": "covered-bench-def9a7-upright",
 		"label": "covered bench",
 		"bbox": {
 			"x": 760,
@@ -80,7 +81,7 @@
 				"y": 842
 			}
 		],
-		"png": "6065315bab13a573e90332cdee9e30dc20d22c31238b985b255cb48a71651023.occluder-covered-bench-def9a7-upright-upright-22.png",
+		"png": "6065315bab13a573e90332cdee9e30dc20d22c31238b985b255cb48a71651023.occluder-covered-bench-def9a7-upright-23.png",
 		"maskCoverage": {
 			"referencePixels": 50506,
 			"retainedPixels": 50506,
@@ -88,11 +89,12 @@
 		},
 		"heightMetres": 0.8145771832794846,
 		"floorDecal": false,
+		"floorDecalSource": "height",
 		"obstacle": true,
-		"layerDerivation": 22
+		"layerDerivation": 23
 	},
 	{
-		"id": "covered-bench-def9a7-flat-flat",
+		"id": "covered-bench-def9a7-flat",
 		"label": "covered bench",
 		"bbox": {
 			"x": 798,
@@ -126,7 +128,7 @@
 				"y": 813
 			}
 		],
-		"png": "6065315bab13a573e90332cdee9e30dc20d22c31238b985b255cb48a71651023.occluder-covered-bench-def9a7-flat-flat-22.png",
+		"png": "6065315bab13a573e90332cdee9e30dc20d22c31238b985b255cb48a71651023.occluder-covered-bench-def9a7-flat-23.png",
 		"maskCoverage": {
 			"referencePixels": 62,
 			"retainedPixels": 62,
@@ -134,7 +136,8 @@
 		},
 		"heightMetres": 0.14156011477337066,
 		"floorDecal": true,
+		"floorDecalSource": "explicit",
 		"obstacle": true,
-		"layerDerivation": 22
+		"layerDerivation": 23
 	}
 ]

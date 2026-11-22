@@ -1,0 +1,23 @@
+{
+	"switches": [
+		{
+			"frame": 0,
+			"foot": "L",
+			"point": {
+				"x": 108.0,
+				"y": 944.0
+			}
+		},
+		{
+			"frame": 17,
+			"foot": "R",
+			"point": {
+				"x": 135.0,
+				"y": 926.0
+			}
+		}
+	],
+	"patch": [32.305, 43.65],
+	"searchRadius": 24,
+	"method": "cut-stride.py plants"
+}

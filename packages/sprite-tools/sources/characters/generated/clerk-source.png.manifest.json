@@ -1,0 +1,9 @@
+{
+  "model": "fal-ai/nano-banana-2/edit",
+  "requestId": "01a170f3-8103-7a30-8cae-12b2cc10a7ad",
+  "styleReferences": [
+    "/Users/gorkolas/Developer/anima/docs/art/@hermes.jpeg",
+    "/Users/gorkolas/Developer/anima/docs/art/@kat.jpeg"
+  ],
+  "prompt": "Create exactly ONE full-body character still of a NEW character in the same art style as the reference images: clean hand-inked painterly cartoon rendering, fine fabric texture, muted colours. The character: A tired man in his sixties who has sold bus tickets in a small-town depot for thirty years: thin grey hair combed over, deep lines, reading glasses on a cord, a faded blue short-sleeved uniform shirt with a name badge, dark trousers, worn black shoes, a pen in the shirt pocket. Standing relaxed upright, three-quarter view facing slightly left, arms down, feet slightly apart, neutral expression. Full body and all shoes visible. Centered figure occupies 82 percent of portrait image height, generous empty margin. Plain uniform #828282 gray background, no floor, no shadows, no text, no extra figures."
+}

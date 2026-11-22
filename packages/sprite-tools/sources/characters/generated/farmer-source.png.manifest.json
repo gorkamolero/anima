@@ -1,0 +1,9 @@
+{
+  "model": "fal-ai/nano-banana-2/edit",
+  "requestId": "01a170f4-5796-7330-adaa-5a7c89783726",
+  "styleReferences": [
+    "/Users/gorkolas/Developer/anima/docs/art/@hermes.jpeg",
+    "/Users/gorkolas/Developer/anima/docs/art/@kat.jpeg"
+  ],
+  "prompt": "Create exactly ONE full-body character still of a NEW character in the same art style as the reference images: clean hand-inked painterly cartoon rendering, fine fabric texture, muted colours. The character: An old New England farmer met on the road outside Innsmouth: weathered, sunburnt, white stubble, a battered straw hat, patched flannel shirt, denim overalls, muddy boots, a pitchfork he is not carrying now. Standing relaxed upright, three-quarter view facing slightly left, arms down, feet slightly apart, neutral expression. Full body and all shoes visible. Centered figure occupies 82 percent of portrait image height, generous empty margin. Plain uniform #828282 gray background, no floor, no shadows, no text, no extra figures."
+}
