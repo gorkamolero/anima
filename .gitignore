@@ -2,6 +2,7 @@
 node_modules/
 .pnpm-store/
 .venv/
+__pycache__/
 
 # Build outputs
 dist/
@@ -27,6 +28,7 @@ npm-debug.log*
 # Generated previews
 *_preview.gif
 *_preview.mov
+*.frame0.png
 
 # Turso
 *.db
@@ -45,3 +47,4 @@ packages/sprite-tools/output/
 
 # paid-service keys for the API dev server
 api/keys.local
+.claude/settings.local.json
