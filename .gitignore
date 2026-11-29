@@ -35,3 +35,4 @@ npm-debug.log*
 *.db-journal
 .env
 .venv/
+.claude/settings.local.json
